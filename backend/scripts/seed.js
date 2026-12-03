@@ -9,6 +9,11 @@ const connectDB = require("../config/database");
 const Organization = require("../models/Organization");
 const User = require("../models/User");
 const Ticket = require("../models/Ticket");
+if (!process.argv.includes("--force")) {
+  console.log("Le seed EFFACE toutes les données de la base.");
+  console.log("Pour continuer, lancez : npm run seed -- --force");
+  process.exit(0);
+}
 
 const seedDatabase = async () => {
   try {
