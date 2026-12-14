@@ -9,6 +9,7 @@ node_modules/
 # Logs
 *.log
 logs/
+dist
 
 # System files
 .DS_Store
