@@ -144,3 +144,19 @@ select.inline { padding: 4px 8px; width: auto; font-size: 0.85rem; }
   --accent-soft: hsl(var(--hue) 45% 94%);
   --side: hsl(var(--hue) 35% 14%);
 }
+/* Page de connexion centrée sur grand écran */
+.auth {
+  grid-template-columns: minmax(0, 520px) minmax(360px, 460px);
+  justify-content: center;
+  gap: 80px;
+}
+@media (max-width: 860px) {
+  .auth {
+    grid-template-columns: 1fr;
+    justify-content: stretch;
+    gap: 28px;
+  }
+}
+
+/* Contenu de l'application centré sur grand écran */
+.content { margin: 0 auto; }
